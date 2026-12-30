@@ -4,7 +4,7 @@ uvicorn==0.54.0
 pydantic==2.14.1
 pandas==3.0.6
 numpy==2.5.3
-pyarrow==25.0.1
+pyarrow==26.0.1
 duckdb==1.5.6
 xarray==2026.9.0
 h5netcdf==1.8.2
